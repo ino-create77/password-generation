@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パスワードジェネレーター</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head> 
+<body>
+  <div class="container">
+    <div>
+      <input type="text" id="inputPass">
+    </div>
+    <div>
+      <button id="btn">パスワード作成</button>
+    </div>
+    <div class="size-wrap">
+      <span>桁数</span>
+      <input type="text" id="pass-size" value="8">
+    </div>
+    <div class="ratio-wrap">
+      <div class="ratio-set">
+        <div>英小</div>
+        <input type="number" id="lowercaseMin" value="3">
+      </div>
+      <div class="ratio-set">
+        <div>英大</div>
+        <input type="number" id="uppercaseMin" value="1">
+      </div>
+      <div class="ratio-set">
+        <div>数字</div>
+        <input type="number" id="numbersMin" value="3">
+      </div>
+      <div class="ratio-set">
+        <div>記号</div>
+        <input type="number" id="symbolsMin" value="1">
+      </div>
+    </div>
+  </div><!-- /.container -->
+</body>
+</html>

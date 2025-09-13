@@ -1,0 +1,59 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 300px;
+}
+
+.container {
+  width: min(100%, 300px);
+  padding: .5rem;
+}
+
+#inputPass {
+  width: 100%;
+  font-size: 18px;
+  padding: .2rem 0 .2rem .5rem;
+}
+
+#btn {
+  /* width: min(50%, 150px); */
+  padding: .2rem;
+  margin: .5rem 0;
+}
+
+.size-wrap {
+  /* width: min(50%, 150px); */
+  display: flex;
+  align-items: center;
+  gap: 1rem
+}
+
+#pass-size {
+  /* width: 100px; */
+  font-size: 17px;
+  /* line-height: 1.5; */
+  padding: .2rem 0.5rem .2rem;
+}
+
+.ratio-wrap {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-top: .5rem;
+}
+
+.ratio-set {
+  width: 25%;
+}
+
+.ratio-set input {
+  width: 100%;
+  line-height: 1.5;
+  padding-left: .5rem;
+}
